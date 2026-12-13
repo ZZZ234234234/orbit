@@ -1,0 +1,7 @@
+# 打包和测试用的是这些版本，其他版本没有验证过
+pywin32==312
+Pillow==12.2.0
+numpy==2.4.4
+scipy==1.17.1
+contourpy==1.3.3
+onnxruntime==1.32.0

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+# 打包产物
+build/
+dist/
+build-console/
+dist-console/
+
+# 开发探针：预览图和桌面快照里带着本机信息，不随仓库分发
+probe/
+reference/
