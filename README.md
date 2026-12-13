@@ -1,5 +1,9 @@
 # Orbit
 
+[![Release](https://img.shields.io/github/v/release/ZZZ234234234/orbit)](https://github.com/ZZZ234234234/orbit/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ZZZ234234234/orbit/total)](https://github.com/ZZZ234234234/orbit/releases)
+[![License](https://img.shields.io/github/license/ZZZ234234234/orbit)](LICENSE)
+
 让 Windows 桌面图标沿着轨道跑起来。图标画在自己的透明图层里，不抢点击；真正的桌面图标只是被隐藏，位置从不改动，退出时原样恢复。
 
 **[下载 Orbit.exe](https://github.com/ZZZ234234234/orbit/releases/latest/download/Orbit.exe)**（约 98 MB，免安装，双击即用） · [全部版本](https://github.com/ZZZ234234234/orbit/releases)
@@ -91,3 +95,5 @@ pyinstaller Orbit.spec
 ## 许可证
 
 MIT，见 [LICENSE](LICENSE)。
+
+觉得有用的话欢迎点个 Star，有问题直接开 Issue。
